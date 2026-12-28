@@ -1,0 +1,38 @@
+# Local media & runtime data (never commit user videos or generated outputs)
+backend/storage/uploads/*
+backend/storage/clips/*
+backend/storage/transcripts/*
+backend/storage/thumbnails/*
+backend/storage/exports/*
+backend/storage/clipper.db
+backend/storage/clipper.db-shm
+backend/storage/clipper.db-wal
+
+# Keep the lightweight YuNet ONNX model for out-of-the-box face tracking
+!backend/storage/face_detection_yunet_2023mar.onnx
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary test scripts & artifacts
+test_*.py
+test_*.mp4
+debug_*.jpg
+*.log
